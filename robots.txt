@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://juancarlos-qw.github.io/tattoo-studio/sitemap.xml
